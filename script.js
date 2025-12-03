@@ -451,8 +451,11 @@ loadAccounts();
 checkAuthorization();
 loadCart();
 
-let logoutBtn = document.getElementById('logoutid');
-logoutBtn.onclick = logOut
+if(document.title !== 'Login' && document.title !== 'Signup')
+{
+    let logoutBtn = document.getElementById('logoutid');
+    logoutBtn.onclick = logOut
+}
 
 if(document.title === 'Login' || document.title === 'Signup')
     validateUser();
