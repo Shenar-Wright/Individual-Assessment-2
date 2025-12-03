@@ -1,0 +1,131 @@
+<!-- 
+Shenar Wright
+2401552
+Friday 12PM
+Web Programming (CIT2011)
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="checkout, payment, football boots, Shenar's Boot Store">
+    <meta name="author" content="Shenar Wright">
+    <title>Checkout</title>
+
+
+    <!-- linking stylesheet and javascript -->
+    <link rel="stylesheet" href="../style.css">
+    <script src="../script.js" defer></script>
+</head>
+<body class="index">
+
+    <header>
+        <div class="logo">
+            <img src="../assets/SBSlogo.png" alt="Website Logo" class="logo">
+        </div>
+        <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart</a>
+        </nav>
+    </header>
+
+
+    <!-- checkout container -->
+    <div class="checkout-container">
+
+        <!-- page title -->
+        <h1 class="checkout-title">Checkout</h1>
+
+        <!-- two-column checkout layout -->
+        <div class="checkout-grid">
+
+
+            <!-- billing details section -->
+            <div class="checkout-section">
+                <h2 class="section-title">Billing Details</h2>
+
+                <label class="checkout-label">Full Name</label>
+                <input type="text" class="checkout-input" placeholder="Enter your full name">
+
+                <label class="checkout-label">Email</label>
+                <input type="email" class="checkout-input" placeholder="Enter your email">
+
+                <label class="checkout-label">Address</label>
+                <input type="text" class="checkout-input" placeholder="Street address">
+
+                <label class="checkout-label">City</label>
+                <input type="text" class="checkout-input" placeholder="City name">
+
+                <label class="checkout-label">Postal Code</label>
+                <input type="text" class="checkout-input" placeholder="Postal code">
+
+                <label class="checkout-label">Payment Method</label>
+                <select id="payment-method" class="checkout-input">
+                    <option value="">-- Select Payment Method --</option>
+                    <option value="card">Credit / Debit Card</option>
+                    <option value="cod">Cash on Delivery</option>
+                </select>
+
+                <!-- Card fields (hidden until "card" is selected) -->
+                <div id="card-fields" style="display:none; margin-top:20px;">
+
+                    <label>Card Number</label>
+                    <input type="text" class="checkout-input" placeholder="1234 5678 9012 3456">
+
+                    <label>Expiry Date</label>
+                    <input type="text" class="checkout-input" placeholder="MM/YY">
+
+                    <label>CVV</label>
+                    <input type="text" class="checkout-input" placeholder="123">
+
+                </div>
+
+            </div>
+
+            <!-- order summary section -->
+            <div class="checkout-section">
+                <h2 class="section-title">Order Summary</h2>
+
+                <!-- dynamic order items container -->
+                <div id="order-items"></div>
+
+
+                <hr class="checkout-line">
+
+                <!-- cloned template row -->
+                <div class="checkout-summary">
+                    <div class="checkout-summary-item-row" id="template">
+                        <span>Name</span>
+                        <span>1</span>
+                        <span>0.00</span>
+                    </div>
+                </div>
+
+                <!-- cost calculations -->
+                <div class="checkout-summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">0.00</span>
+                </div>
+
+                <div class="checkout-summary-row">
+                    <span>Tax</span>
+                    <span id="tax">0.00</span>
+                </div>
+
+                <div class="checkout-summary-row total">
+                    <span>Total</span>
+                    <span id="total">0.00</span>
+                </div>
+
+                <!-- place order button -->
+                <button class="checkout-btn">Place Order</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

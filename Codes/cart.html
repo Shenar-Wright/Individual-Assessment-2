@@ -1,0 +1,60 @@
+<!-- 
+Shenar Wright
+2401552
+Friday 12PM
+Web Programming (CIT2011)
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="shopping cart, football boots, Shenar's Boot Store">
+    <meta name="author" content="Shenar Wright">
+    <title>Cart</title>
+
+
+    <!-- linking stylesheet and javascript -->
+    <link rel="stylesheet" href="../style.css">
+    <script src="../script.js" defer></script>
+</head>
+<body id= "top" class="index">
+
+
+    <!-- navigation bar -->
+    <header>
+        <div class="logo">
+            <img src="../assets/SBSlogo.png" alt="Website Logo" class="logo">
+        </div>
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="checkout.html">Checkout</a>
+        </nav>
+    </header>
+
+
+    <!-- page title -->
+    <h1>Cart</h1>
+
+
+    <!-- cart grid container -->
+    <div class="cart-grid">
+        <!-- hidden template for cloning cart items -->
+            <div class="cart-card hidden" id="cart-template">
+            <img src="" alt="cart item image" class="cart-card-img">
+            <p class="cart-card-name">Item Name</p>
+            <span class="cart-card-price">$0.00</span>
+            <input type="number" class="cart-card-qty" min="1" value="1">
+            <button class="cart-card-remove">Remove</button>
+        </div>
+    </div>
+
+    <!--footer-->
+    <footer class="footer">
+        <p>© 2025 Shenar's Boot Store. <a href="mailto:2401552@utech.edu.jm">2401552@utech.edu.jm</a></p>
+        <a id="backtotop" href="#top">Back to the top</a>
+    </footer>
+
+</body>
+</html>

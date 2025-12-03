@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Addidas F50 Aquagreen",
+    "price": 90.00,
+    "src": "../assets/Addidas F50 Aquagreen.png",
+    "alt": "Adidas F50 football boots in aquagreen color"
+  },
+  {
+    "name": "Addidas F50 Gold",
+    "price": 90.00,
+    "src": "../assets/Addidas F50 Gold.png",
+    "alt": "Adidas F50 football boots in metallic gold"
+  },
+  {
+    "name": "Addidas F50 Grey",
+    "price": 90.00,
+    "src": "../assets/Addidas F50 Grey.png",
+    "alt": "Adidas F50 football boots in grey"
+  },
+  {
+    "name": "Addidas F50 Messi",
+    "price": 120.00,
+    "src": "../assets/Addidas F50 Messi.png",
+    "alt": "Adidas F50 Messi edition football boots"
+  },
+  {
+    "name": "Addidas F50 Purple",
+    "price": 90.00,
+    "src": "../assets/Addidas F50 Purple.png",
+    "alt": "Adidas F50 football boots in purple"
+  },
+  {
+    "name": "Addidas F50 White",
+    "price": 90.00,
+    "src": "../assets/Addidas F50 white.png",
+    "alt": "Adidas F50 football boots in white"
+  },
+  {
+    "name": "Addidas F50",
+    "price": 100.00,
+    "src": "../assets/Addidas f50.png",
+    "alt": "Classic Adidas F50 football boots"
+  },
+  {
+    "name": "Addidas Predator Turf",
+    "price": 80.00,
+    "src": "../assets/Addidas predator turf.png",
+    "alt": "Adidas Predator Turf football boots"
+  },
+  {
+    "name": "Addidas Toni Kroos",
+    "price": 120.00,
+    "src": "../assets/Addidas Toni Kroos.png",
+    "alt": "Adidas Toni Kroos signature football boots"
+  },
+  {
+    "name": "Addidas Ultra",
+    "price": 120.00,
+    "src": "../assets/Addidas ultra.png",
+    "alt": "Adidas Ultra football boots"
+  },
+  {
+    "name": "Addidas Predator Celestial",
+    "price": 100.00,
+    "src": "../assets/Addids predator celestial.png",
+    "alt": "Adidas Predator Celestial football boots"
+  },
+  {
+    "name": "Nike Air Zoom",
+    "price": 100.00,
+    "src": "../assets/Nike air zoom IX.png",
+    "alt": "Nike Air Zoom IX football boots"
+  }
+]

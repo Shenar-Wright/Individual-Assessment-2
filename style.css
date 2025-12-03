@@ -1,0 +1,540 @@
+/* 
+Shenar Wright
+2401552
+Friday 12PM
+Web Programming (CIT2011)
+*/
+
+/* Reset default margin and padding for all elements */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Reusable color variables */
+:root {
+    --accent-color: rgb(101, 186, 214);
+    --base-color: white;
+    --text-color: black;
+    --input-color: #F3F0FF;
+    --accent-dark: #3A8AA5;
+    --flag-color: rgb(203, 55, 55);
+    --shadow-color: rgba(0,0,0,0.1);
+}
+
+/* Global text styling */
+html {
+    font-family: 'Times New Roman', Times, serif;
+    color: var(--text-color);
+    text-align: center;
+    font-size: 12pt;
+}
+
+/* Signup page layout */
+.signup {
+    display: flex;
+    min-height: 100vh;
+    background-image: url(assets/background.jpg);
+    background-size: cover;
+    background-position: right;
+    overflow: hidden;
+}
+
+.logo {
+  display: block;          /* makes the image respect margin auto */
+  margin: 0 auto;          /* centers horizontally */
+  width: 80px;             /* small size, adjust as needed */
+  height: auto;            /* keeps aspect ratio */
+  margin-bottom: 15px;
+}
+
+/* Form wrapper box */
+.wrapper {
+    box-sizing: border-box;
+    background-color: var(--base-color);
+    height: 100vh;
+    width: 50%;
+    min-width: 400px;
+    padding: 40px;
+    border-radius: 0 20px 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Form container */
+form {
+    width: min(400px, 100%);
+    margin-top: 20px;
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Each form row */
+form > div {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Input labels (icons/boxes on left side) */
+form label {
+    flex-shrink: 0;
+    height: 50px;
+    width: 50px;
+    background-color: var(--accent-color);
+    fill: var(--base-color);
+    color: var(--base-color);
+    border-radius: 10px 0 0 10px;
+    display: flex;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 500;
+    align-items: center;
+}
+
+/* Input fields */
+form input {
+    box-sizing: border-box;
+    flex-grow: 1;
+    min-width: 0;
+    height: 50px;
+    padding: 1em;
+    font: inherit;
+    border-radius: 0 10px 10px 0;
+    border: 3px solid var(--input-color);
+    border-left: none;
+    background-color: var(--input-color);
+    transition: border-color 150ms ease;
+}
+
+/* Input hover effect */
+form input:hover {
+    border-color: var(--accent-color);
+}
+
+/* Input focus effect */
+form input:focus {
+    outline: none;
+    border-color: var(--text-color);
+}
+
+/* Change label color when input is focused */
+div:has(input:focus) > label {
+    background-color: var(--text-color);
+}
+
+/* Placeholder text styling */
+form input::placeholder {
+    color: var(--text-color);
+}
+
+/* Submit button */
+form button {
+    margin-top: 10px;
+    border: none;
+    border-radius: 100px;
+    padding: .85em 4em;
+    background-color: var(--accent-color);
+    color: var(--base-color);
+    font: inherit;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 150ms ease;
+}
+
+/* Button hover effect */
+form button:hover {
+    background-color: var(--accent-dark);
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: var(--accent-color);
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* Error styling for incorrect inputs */
+form div.incorrect label {
+    background-color: var(--flag-color);
+}
+form div.incorrect input {
+    border-color: var(--flag-color);
+}
+#error-message {
+    color: var(--flag-color);
+}
+
+/* Index page container */
+.index {
+    padding: min(50px, 7%);
+    background-color: var(--base-color);
+}
+
+/* Headings */
+h1 {
+    align-items: center;
+    font-size: 3rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 30px 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* Product grid */
+.products-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    justify-content: center;
+    gap: 2em;
+    padding: 2em;
+}
+
+/* Product card */
+.product {
+    background: var(--base-color);
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid black;
+    box-shadow: 0 2px 6px var(--shadow-color);
+    transition: 200ms ease;
+}
+.product p {
+    font-weight: 600;
+}
+.product img {
+    height: 200px;
+    border-radius: 10px;
+    object-fit: contain;
+}
+.product:hover {
+    transform: scale(1.05);
+}
+
+/* Navigation bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em 2em;
+    background-color: var(--base-color);
+    box-shadow: 0 2px 5px var(--shadow-color);
+    border-radius: 10px;
+}
+.navbar a:hover {
+    transform: scale(1.05);
+    background-color: var(--accent-dark);
+}
+.navbar a {
+    font-weight: bold;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--base-color);
+    padding: 1.5em;
+    text-align: center;
+    margin-top: 2em;
+    box-shadow: 0 -2px 5px var(--shadow-color);
+}
+.footer p {
+    font-size: 0.9rem;
+    color: var(--text-color);
+}
+
+/* Cart grid layout */
+.cart-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2em;
+    padding: 2em;
+}
+
+/* Cart item card */
+.cart-card {
+    background: var(--base-color);
+    padding: 1em;
+    display: none;
+    flex-direction: column;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid black;
+    box-shadow: 0 2px 6px var(--shadow-color);
+    transition: 0.2s ease;
+    width: 250px;
+    margin: auto;
+}
+.cart-card:hover {
+    transform: scale(1.05);
+}
+
+/* Cart card elements */
+.cart-card-img {
+    height: 150px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.cart-card-name {
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+.cart-card-price {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.cart-card-qty {
+    width: 80px;
+    margin: 10px auto;
+    padding: 5px;
+    border-radius: 8px;
+    border: 2px solid var(--input-color);
+    background: var(--input-color);
+    text-align: center;
+    font-weight: bold;
+}
+.cart-card-qty:focus {
+    border-color: var(--accent-color);
+}
+.cart-card-remove {
+    margin-top: 10px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    background: var(--accent-color);
+    border: none;
+    color: var(--base-color);
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.cart-card-remove:hover {
+    background: var(--accent-dark);
+}
+
+/* Checkout container */
+.checkout-container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 2em;
+    background: var(--base-color);
+    color: var(--text-color);
+}
+
+.checkout-title {
+    text-align: center;
+    color: var(--secondary-color);
+    margin-bottom: 1em;
+    font-size: 2em;
+}
+
+.checkout-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2em;
+}
+
+.section-title {
+    margin-bottom: 1em;
+    color: var(--accent-color);
+    font-size: 1.4em;
+}
+
+.checkout-label {
+    font-weight: 600;
+    margin-top: 10px;
+    display: block;
+}
+
+.checkout-input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid var(--primary-color);
+    background: var(--input-color);
+    color: var(--text-color);
+    margin-bottom: 10px;
+}
+
+.checkout-input:focus {
+    border-color: var(--accent-color);
+    outline: none;
+}
+
+.checkout-section {
+    background: var(--negative-space);
+    padding: 20px;
+    border: 1px solid var(--contrast-color);
+    border-radius: 10px;
+}
+
+.checkout-line {
+    border: none;
+    border-top: 1px solid var(--contrast-color);
+    margin: 15px 0;
+}
+
+.checkout-summary{
+    display: grid;
+    margin: 8px 0;
+}
+
+.checkout-summary-item-row{
+    display: none;
+    grid-template-columns: 3fr 1fr 0.5fr;
+    text-align: left;
+    margin: 3px 0px;
+}
+
+.checkout-summary-item-row span:nth-child(3){
+    text-align: right;
+}
+
+.checkout-summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin: 8px 0;
+}
+.checkout-summary-row.total {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: var(--secondary-color);
+}
+
+.checkout-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: var(--accent-color);
+    border: none;
+    color: var(--base-color);
+    border-radius: 10px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.checkout-btn:hover {
+    filter: brightness(0.9);
+}
+
+.hidden-card-fields {
+    display: none;
+    margin-top: 20px;
+} 
+
+
+/* Add to Cart button */
+.add-to-cart-button {
+    background-color: var(--accent-color);
+    color: var(--base-color);
+    padding: 0.8em 1.2em;
+    margin-top: 10px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 200ms ease;
+    width: 100%;
+    text-transform: uppercase;
+}
+.add-to-cart-button:hover {
+    background-color: var(--accent-dark);
+    transform: scale(1.05);
+}
+.add-to-cart-button:active {
+    transform: scale(0.95);
+}
+
+/* About page container */
+.about-container {
+    max-width: 800px;
+    margin: 3rem auto;
+    padding: 2rem;
+}
+.about-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.about-card {
+    background: var(--base-color);
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px var(--shadow-color);
+    text-align: left;
+}
+.about-card h2 {
+    color: var(--accent-color);
+    margin-bottom: 0.8rem;
+}
+.about-card p {
+    margin: 0.5rem 0;
+}
+.about-card a.mailto {
+    display: inline-block;
+    background: var(--accent-color);
+    color: var(--base-color);
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-weight: 600;
+}
+.about-card a.mailto:hover {
+    background: var(--accent-dark);
+}
+
+
+/* Universal responsive adjustments for all pages */
+@media(max-width: 900px) {
+    .wrapper {
+        width: min(90%, 100%);
+        border-radius: 0;
+        padding: 20px;
+    }
+    h1 {
+        font-size: 2rem;
+    }
+    .products-list {
+        grid-template-columns: 1fr;
+        gap: 1.5em;
+        padding: 1em;
+    }
+    .product img {
+        height: 150px;
+    }
+    .cart-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5em;
+        padding: 1em;
+    }
+    .checkout-grid {
+        grid-template-columns: 1fr;
+        gap: 1em;
+    }
+    .container-invoice {
+        grid-template-columns: 1fr;
+        padding: 10px;
+        gap: 20px;
+    }
+    .invoice-preview {
+        max-width: 100%;
+    }
+    .add-to-cart-button,
+    .checkout-btn,
+    .invoice-btn,
+    form button {
+        width: 100%;
+    }
+}
