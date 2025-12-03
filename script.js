@@ -406,6 +406,12 @@ function getLoginFormErrors(email, password){
     }
 }
 
+function logOut()
+{
+    setLoggedIn('false')
+    window.location.href = 'login.html'
+}
+
 function loadAccounts()
 {
     Accounts = JSON.parse(localStorage.getItem('accounts'))
@@ -444,6 +450,9 @@ function setLoggedIn(logIn)
 loadAccounts();
 checkAuthorization();
 loadCart();
+
+let logoutBtn = document.getElementById('logoutid');
+logoutBtn.onclick = logOut
 
 if(document.title === 'Login' || document.title === 'Signup')
     validateUser();
